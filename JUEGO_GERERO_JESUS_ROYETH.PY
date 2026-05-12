@@ -51,6 +51,10 @@ class Guerrero(Personaje):
         self.aplicar_daño(objetivo, daño)
 
     def habilidad_especial(self, objetivo):
+
+
+
+
         daño = self.ataque * 1.5
         print("🛡️ GOLPE BRUTAL")
         self.aplicar_daño(objetivo, daño, permitir_critico=False)
